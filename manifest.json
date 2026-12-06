@@ -1,0 +1,10 @@
+{
+  "id": "python-editor-viewer",
+  "name": "Python-Editor-Viewer",
+  "version": "0.2.0",
+  "minAppVersion": "1.5.0",
+  "description": "View and edit Python files (.py) with syntax highlighting. Does not run code.",
+  "author": "Valerian",
+  "authorUrl": "https://github.com/Valerian-arch",
+  "isDesktopOnly": false
+}
